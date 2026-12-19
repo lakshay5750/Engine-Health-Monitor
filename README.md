@@ -63,4 +63,5 @@ Check it at http://127.0.0.1:8000/docs
 - Features: 14 informative sensors, their 10-cycle rolling averages, and the cycle number.
 - Target: RUL capped at 125 cycles (standard practice for C-MAPSS).
 - Validation: engines are split into train and test, so no engine is in both.
-- Report your own RMSE after training on the real data. Do not reuse numbers from the synthetic run.
+- Report your own RMSE after training on the real data. Do not reuse numbers from the synthetic run.building
+  
